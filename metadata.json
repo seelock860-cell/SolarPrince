@@ -1,0 +1,6 @@
+{
+  "name": "SolarPrince",
+  "description": "SolarPrince provides reliable, affordable and sustainable solar energy solutions for homes, businesses and industries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

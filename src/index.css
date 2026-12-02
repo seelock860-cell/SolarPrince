@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --color-navy-950: #061326;
+  --color-navy-900: #0B1F3A;
+  --color-navy-800: #112C50;
+  --color-navy-700: #1A3C6B;
+  --color-forest-900: #0E3B20;
+  --color-forest-800: #14532D;
+  --color-forest-700: #166534;
+  --color-forest-600: #15803D;
+  --color-cream-50: #FCFBF8;
+  --color-cream-100: #F7F4EC;
+  --color-cream-200: #ECE6D7;
+  --color-gold-500: #C89B3C;
+  --color-gold-400: #D9AF52;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+@keyframes whatsapp-pump {
+  0%, 100% {
+    transform: scale(1);
+  }
+  25% {
+    transform: scale(1.1);
+  }
+  45% {
+    transform: scale(1);
+  }
+  65% {
+    transform: scale(1.07);
+  }
+}
+
+@keyframes whatsapp-ring {
+  0% {
+    transform: scale(1);
+    opacity: 0.7;
+  }
+  75%, 100% {
+    transform: scale(1.6);
+    opacity: 0;
+  }
+}
+
+.animate-whatsapp-pump {
+  animation: whatsapp-pump 1.8s ease-in-out infinite;
+}
+
+.animate-whatsapp-ring {
+  animation: whatsapp-ring 1.8s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
